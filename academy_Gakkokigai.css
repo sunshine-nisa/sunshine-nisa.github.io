@@ -1391,3 +1391,54 @@ span.comments_count a {
     padding: 0 !important;
 }
 }
+
+@media (max-width: 360px) {
+  
+.left-menu__friends.left-menu__friends_offline,
+.blog__iread,
+.blog__gifts,
+.blog__last-comments,
+.blog__refferers { 
+    background: var(--post);
+    padding: 20px;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.left-menu__friends.left-menu__friends_offline:before,
+.blog__iread:before,
+.blog__gifts:before,
+.blog__last-comments:before,
+.blog__refferers:before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    inset: 0;
+    pointer-events: none;
+    background: url(https://i1.beon.fun/53/92/9253/48/2016848/ramka-verh2.png) left top repeat-x,
+        url(https://i1.beon.fun/53/92/9253/48/2016848/ramka-verh2.png) left bottom repeat-x,
+        url(https://i1.beon.fun/53/92/9253/49/2016849/ramka-bok2.png) left top repeat-y,
+        url(https://i1.beon.fun/53/92/9253/49/2016849/ramka-bok2.png) right top repeat-y;
+    background-size: 105px 5px, 105px 5px, 5px 171px, 5px 105px;
+}
+
+.left-menu__friends.left-menu__friends_offline:after,
+.blog__iread:after,
+.blog__gifts:after,
+.blog__last-comments:after,
+.blog__refferers:after {
+    content: '';
+    position: absolute;
+    top: -40px !important;
+    left: -22px !important;
+    right: 0px !important;
+    bottom: -24px !important;
+    inset: 0;
+    pointer-events: none;
+    background: url(https://i1.beon.fun/53/92/9253/55/2016855/menyu-pravyy-verh.png) right -1px top 39px no-repeat, 
+        url(https://i1.beon.fun/53/92/9253/54/2016854/menyu-levyy-niz.png) left 21px bottom 23px no-repeat, 
+        url(https://i1.beon.fun/53/92/9253/32/2016832/post-pravyy-niz3.png) right -1px bottom 23px no-repeat,
+        url(https://i1.beon.fun/53/92/9253/37/2016837/post-levyy-verhniy.png) left 21px top 39px no-repeat;
+    background-size: 80px 68px, 80px 68px, 80px 68px, 80px 68px;
+}
+}
