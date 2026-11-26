@@ -444,13 +444,13 @@ div.blog__about.pb-2 > div > div.text-center:before {
     position: absolute;
     top: -40px !important;
     left: -22px !important;
-    right: 0px !important;
+    right: -34px !important;
     bottom: -24px !important;
     inset: 0;
     pointer-events: none;
-    background: url(https://i1.beon.fun/53/92/9253/55/2016855/menyu-pravyy-verh.png) right -1px top 39px no-repeat, 
+    background: url(https://i1.beon.fun/53/92/9253/55/2016855/menyu-pravyy-verh.png) right 33px top 39px no-repeat, 
         url(https://i1.beon.fun/53/92/9253/54/2016854/menyu-levyy-niz.png) left 21px bottom 23px no-repeat, 
-        url(https://i1.beon.fun/53/92/9253/32/2016832/post-pravyy-niz3.png) right -1px bottom 23px no-repeat,
+        url(https://i1.beon.fun/53/92/9253/32/2016832/post-pravyy-niz3.png) right 3px bottom 23px no-repeat,
         url(https://i1.beon.fun/53/92/9253/37/2016837/post-levyy-verhniy.png) left 21px top 39px no-repeat;
     background-size: 80px 68px, 80px 68px, 80px 68px, 80px 68px;
 }
@@ -1136,13 +1136,13 @@ nav.navbar .navbar-brand:hover:before {
     position: absolute;
     top: -40px !important;
     left: -22px !important;
-    right: -34px !important;
+    right: 0px !important;
     bottom: -24px !important;
     inset: 0;
     pointer-events: none;
-    background: url(https://i1.beon.fun/53/92/9253/55/2016855/menyu-pravyy-verh.png) right 33px top 39px no-repeat, 
+    background: url(https://i1.beon.fun/53/92/9253/55/2016855/menyu-pravyy-verh.png) right -1px top 39px no-repeat, 
         url(https://i1.beon.fun/53/92/9253/54/2016854/menyu-levyy-niz.png) left 21px bottom 23px no-repeat, 
-        url(https://i1.beon.fun/53/92/9253/32/2016832/post-pravyy-niz3.png) right 33px bottom 23px no-repeat,
+        url(https://i1.beon.fun/53/92/9253/32/2016832/post-pravyy-niz3.png) right -1px bottom 23px no-repeat,
         url(https://i1.beon.fun/53/92/9253/37/2016837/post-levyy-verhniy.png) left 21px top 39px no-repeat;
     background-size: 80px 68px, 80px 68px, 80px 68px, 80px 68px;
 }
