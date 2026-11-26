@@ -394,7 +394,7 @@ div.blog__about.pb-2 > div > div.text-center:before {
     background-size: 202px 289px;
 }
 
-
+.left-menu > div,
 .left-menu__user-notification.left-menu__unread-message,
 .notifications__comments.left-menu__user-notification,
 .left-menu__user-notification.left-menu__unread-notifications,
@@ -411,6 +411,7 @@ div.blog__about.pb-2 > div > div.text-center:before {
     position: relative;
 }
 
+.left-menu > div:before,
 .left-menu__user-notification.left-menu__unread-message:before,
 .notifications__comments.left-menu__user-notification:before,
 .left-menu__user-notification.left-menu__unread-notifications:before,
@@ -432,6 +433,7 @@ div.blog__about.pb-2 > div > div.text-center:before {
     background-size: 105px 5px, 105px 5px, 5px 171px, 5px 105px;
 }
 
+.left-menu > div:after,
 .left-menu__user-notification.left-menu__unread-message:after,
 .notifications__comments.left-menu__user-notification:after,
 .left-menu__user-notification.left-menu__unread-notifications:after,
