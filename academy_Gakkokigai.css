@@ -497,7 +497,6 @@ div.blog__about.pb-2 > div > div.text-center:before {
 
 .post-content, .comment-content {
     background: var(--post);
-    min-height: unset;
     margin: 0px 0px 40px 10px!important;
     padding: 30px;
 }
