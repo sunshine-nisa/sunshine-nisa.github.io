@@ -1319,6 +1319,7 @@ main.py-4 {
 .fa-external-link-alt:before,
 .fa-pen:before,
 .fa-chevron-down:before,
+.fa-thumbtack:before,
 span.comments_count span::before,
 span.comments_count a {
     font-size: 13px!important;
