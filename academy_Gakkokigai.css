@@ -381,7 +381,7 @@ div.blog__about.pb-2 > div > div.text-center {
     margin-bottom: 15px;
 }
 
-div.blog__about > div.text-center:before,
+/*div.blog__about > div.text-center:before,
 div.blog__about.pb-2 > div > div.text-center:before {
     content: ''!important;
     position: absolute;
@@ -392,7 +392,7 @@ div.blog__about.pb-2 > div > div.text-center:before {
     pointer-events: none;
     background: url(https://i1.beon.fun/53/92/9253/21/2024421/logo2.png) no-repeat;
     background-size: 202px 289px;
-}
+}*/
 
 .left-menu__user-notification.left-menu__unread-message,
 .notifications__comments.left-menu__user-notification,
