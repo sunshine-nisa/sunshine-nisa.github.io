@@ -373,15 +373,12 @@ div.blog__about.pb-2 > div > div.text-center > img.mw-100 {
     position: relative;
 }
 
-/*div.blog__about > div.text-center,
+div.blog__about > div.text-center,
 div.blog__about.pb-2 > div > div.text-center {
-    position: relative;
-    width: 202px;
-    height: 289px;
     margin-bottom: 15px;
 }
 
-div.blog__about > div.text-center:before,
+/*div.blog__about > div.text-center:before,
 div.blog__about.pb-2 > div > div.text-center:before {
     content: ''!important;
     position: absolute;
