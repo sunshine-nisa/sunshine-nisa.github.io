@@ -385,7 +385,8 @@ select.cb_img-align,
 [name="membership"],
 [name="allowed"] {
     background: var(--menu-header)!important;
-    border: 1px solid var(--content)!important;
+    border: none!important;
+    border-radius: 6px;
     color: var(--button-text)!important;
 }
 
@@ -407,6 +408,7 @@ select.cb_img-align:focus,
 [name="postcommaccess"]:focus {
     background: var(--button-text)!important;
     border: 1px solid var(--border-right)!important;
+    border-radius: 6px;
     color: var(--text)!important;
     outline: none!important;
 }
