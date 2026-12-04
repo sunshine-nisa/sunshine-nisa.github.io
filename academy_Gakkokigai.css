@@ -333,7 +333,7 @@ nav.navbar a.d-none.d-md-inline[href="#footer"] {
     width: 22%;
     border: none!important;
     margin-right: 25px!important;
-    overflow-x: unset;
+    /*overflow-x: unset;*/
 }
 
 h3.left-menu-text {
