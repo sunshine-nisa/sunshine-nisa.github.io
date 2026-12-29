@@ -1,0 +1,843 @@
+:root {
+    --post: #edf0fd;
+    --header: #d1e2fd;
+    --border: #95b3e3;
+    --text: #5664af;
+    --text-hover: #162578;
+}
+
+.user:before,
+.blog:before,
+.post-content .fa-link:before,
+.pagination-goto,
+[src="/i/access.png"],
+[src="/i/topic_options.png"],
+[src="/i/podcast.png"],
+[src="//beon.fun/i/offline.png"],
+[src="//beon.fun/i/design-off.png"],
+.post-content.blog_total_counter,
+.footer__infolinks.p-1,
+div#page__admincontact.text-center,
+div#footer.p-1,
+div#page__rendertime.p-1,
+[src="https://i1.beon.fun/10/89/8910/63/2058063/logo-z-obvodkoyu.png"] {
+    display: none;
+}
+
+/*-----*/
+
+::selection {
+    color: var(--text);
+    background: var(--header);
+}
+
+a {
+    color: var(--text)!important;
+    text-decoration: unset;
+}
+
+a:hover {
+    color: var(--text-hover)!important;
+    text-decoration: unset;
+}
+
+div {
+    color: var(--text);
+}
+
+input {
+    border: 1px solid var(--border)!important;
+    background: var(--post);
+    color: var(--text);
+}
+
+body {
+    background: url(https://i1.beon.fun/53/92/9253/70/2070370/fonfa.png) no-repeat fixed;
+    background-size: cover;
+    position: relative;
+}
+
+body:before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: url(https://i1.beon.fun/53/92/9253/73/2070473/ugol-vl2.png) top 5px left 19px no-repeat fixed,
+        url(https://i1.beon.fun/53/92/9253/81/2070481/ugol-vp2.png) top 6px right 5px no-repeat fixed,
+        url(https://i1.beon.fun/53/92/9253/82/2070482/ugol-nl2.png) bottom 7px left 5px no-repeat fixed,
+        url(https://i1.beon.fun/53/92/9253/83/2070483/ugol-np2.png) bottom 8px right 21px no-repeat fixed,
+        url(https://i1.beon.fun/53/92/9253/99/2070499/razdelitel-verh2.png) center top 3px no-repeat;
+    background-size: 582px 410px, 600px 430px, 600px 430px, 582px 410px, 150px 27px;
+}
+
+
+/*верх*/
+
+.shadow-sm {
+    box-shadow: none !important;
+}
+
+.bg-white {
+    background-color: #fff0;
+    width: 82.5%;
+    margin-top: 25px !important;
+}
+
+a.navbar-brand {
+    font-size: 0;
+    content: ''!important;
+    position: absolute;
+    background: url(https://i1.beon.fun/53/92/9253/5/2070505/logofa.png) no-repeat;
+    background-size: 173px 80px;
+    width: 173px;
+    height: 80px;
+    top: 14px;
+    left: 23px;
+}
+
+.m2, .m2 a {
+    display: none;
+}
+
+.navbar-expand-md>.container, .navbar-expand-md>.container-fluid {
+    margin: auto;
+    padding-top: 15px;
+    padding-right: 5px;
+    padding-bottom: 15px;
+    border: 1px solid var(--border) !important;
+    background: var(--post);
+}
+
+.pc-menu a  {
+    color: var(--text)!important;
+}
+
+a.navbar-brand:hover {
+    color: var(--text-hover)!important;
+}
+
+.pc-menu a:hover {
+    color: var(--text-hover)!important;
+}
+
+[style="color: red; font-weight: bold;"] {
+    color: var(--text)!important;
+}
+
+/*меню*/
+
+
+[href="/design/disable"] {
+    font-weight: bold;
+    color: var(--text-hover)!important;
+}
+
+[href="/design/disable"]:hover {
+    font-weight: bold;
+    color: var(--text)!important;
+}
+
+.left-menu__friends.left-menu__friends_offline,
+.left-menu__user-notification.left-menu__friends,
+.blog__iread,
+.community__moders,
+.community__members,
+.blog__last-comments,
+.blog__refferers {
+    display: none;
+}
+
+.blog__about {
+    padding-bottom: 7px;
+}
+
+.left-menu > div {
+    margin-bottom: 10px;
+    border: 1px solid var(--border)!important;
+    background: var(--post);
+}
+
+
+.py-4 {
+    width: 80.5%;
+    margin: auto;
+    margin-bottom: 20px !important;
+}
+
+.py-4 + .crumbs  {
+    display:none;
+}
+
+div.crumbs {
+    margin-top: 15px;
+    margin-bottom: 0px;
+    text-align: center;
+}
+
+.crumb-item {
+    font-weight: bold;
+    border-bottom: 1px solid #5664af40;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    float: none;
+    font-weight: bold;
+    padding-bottom: 10px;
+    color: var(--text-hover);
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.left-menu {
+    width: 25%;
+    border: none!important;
+    background: #fff0;
+    margin-right: 10px!important;
+    margin-top: 19px;
+    position: relative;
+}
+
+h3.left-menu-text {
+    background: var(--header) !important;
+    color: var(--text);
+    padding-top: 1px;
+    text-align: center!important;
+}
+
+/*посты*/
+
+.content {
+    margin-top: 20px;
+}
+
+.container-fluid.post-content.p-3 {
+    margin: auto!important;
+}
+
+.post-content {
+    margin: 0 0 45px 10px!important;
+    border: 1px solid var(--border)!important;
+    background: var(--post);
+    padding: 0 10px 0 7px;
+    position: relative;
+    min-height: unset;
+}
+
+.post-row, .comment-row {
+    padding-top: 7px !important;
+}
+
+.post-text a,
+.comment-text a,
+.text-primary {
+    color: var(--text-hover)!important;
+    text-decoration: unset!important;
+    
+    &:hover {
+        color: var(--text)!important;
+        text-decoration: unset!important;
+}
+}
+
+.comment-content {
+    margin: 0 10px 20px!important;
+    margin-right: 0px!important;
+    border: 1px solid var(--border)!important;
+    background: var(--post);
+    padding-left: 7px;
+    padding-right: 10px;
+    padding-bottom: 3px;
+    min-height: unset;
+}
+
+.comment-box h2 {
+    margin-left: 10px;
+}
+
+.post-title, h1 {
+    text-decoration: unset;
+    font-size: 22px;
+}
+
+.post-title-user {
+    font-size: 15px;
+}
+
+.post-header {
+    margin-top: -33px;
+    margin-left: -5px !important;
+}
+
+.post-content.post-page .post-header {
+    margin-top: 0!important;
+    margin-left: 0 !important;
+}
+
+.post-content.post-page {
+    padding: 12px;
+}
+
+.post-avatar {
+    margin-left: 0 !important;
+    padding: 3px;
+    margin-right: 7px!important;
+}
+
+.fa-chevron-down:before {
+    font-size: 12px;
+}
+
+.datebg {
+    display: block;
+    max-width: fit-content;
+    margin-left: auto;
+    margin-right: 15px;
+    margin-bottom: -2px;
+    margin-top: 30px;
+    padding-left: 5px;
+    padding-right: 1px;
+    font-weight: 400;
+    font-size: 13px;
+}
+
+.post-title-date,
+.sign,
+.post__tags-list,
+.small-text,
+.fa-lock-open:before {
+    color: var(--text)!important;
+}
+
+.tag:before {
+    content: '#';
+    font-size: 12px;
+    margin-right: 2px;
+    color: var(--text);
+}
+
+.blog__tags a:before {
+    content: '#';
+    font-size: 12px;
+    color: var(--text);
+}
+
+span.post-title-date+span {
+    font-size: 10px;
+}
+
+.col-md-6.text-right {
+    padding-left: 0!important;
+    padding-right: 0!important;
+}
+
+span.comments_count span {
+    font-size: 0;
+}
+
+span.comments_count span:before {
+    content: "\f075";
+    font-size: 14px;
+    font-family: 'Font Awesome 5 Free';
+    padding-left: 0;
+}
+
+span.comments_count {
+    font-size: 14px;
+}
+
+/*форма*/
+
+.textareabg {
+    border: 1px solid var(--border)!important;
+    background: var(--post);
+    margin-left: 10px;
+    padding: 7px !important;
+    position: relative;
+}
+
+.textarea-wrapper > textarea {
+    border: 1px solid var(--border)!important;
+    background: var(--post);
+    color: var(--text);
+}
+
+input.w-100.input-mood,
+input.w-100.input-music,
+input.w-100.input-want,
+input.w-100.input-tags,
+select,
+select.w-100 {
+    border: 1px solid var(--border)!important;
+    background: var(--post);
+    color: var(--text);
+}
+
+.alert {
+    border: 1px solid var(--border)!important;
+    background: var(--header)!important;
+    color: var(--text)!important;
+    border-radius: 0!important;
+}
+
+.quotation {
+    border-left: 3px solid var(--border);
+    background: linear-gradient(45deg, var(--header), transparent);
+    padding-top: 0!important;
+    color: var(--text);
+}
+
+/*модалка*/
+
+.modal-content {
+    background: var(--post);
+    border: 1px solid var(--border);
+    border-radius: 0!important;
+}
+
+.modal-header {
+    border-bottom: 1px solid var(--border);
+}
+
+.modal-footer {
+    border-top: 1px solid var(--border);
+}
+
+/*кнопки*/
+
+input[type=submit]:nth-child(1),
+input[type=submit]:nth-child(2),
+input[type=submit]:nth-child(3),
+input[type=submit]:nth-child(7),
+input[type=submit]:nth-child(20),
+input[type=button]:nth-child(21),
+input[type=submit]:nth-child(22),
+input[type=submit]:nth-child(25),
+input[type=submit]:nth-child(26),
+input[type=submit]:nth-child(27),
+input[type=submit]:nth-child(23),
+input[type=submit]:nth-child(24),
+#submitpreview {
+    border-radius: 0;
+}
+
+
+span[data-target="#deleteconfirmmodal"],
+[onclick="deleteComment(this)"] { /*кнопка удалить в постах и коммах*/
+    color: var(--text)!important;
+    border-radius: 0;
+}
+
+span[data-target="#deleteconfirmmodal"]:hover,
+[onclick="deleteComment(this)"]:hover {
+    color: var(--text-hover)!important;
+    text-decoration: unset;
+}
+
+.comment-content span[data-target="#deleteconfirmmodal"],
+[onclick="deleteComment(this)"],
+span.repostbutton,
+span.bookmarkbutton,
+span.complaintbutton,
+span.fast-quote {
+    color: var(--text)!important;
+}
+
+.comment-content span[data-target="#deleteconfirmmodal"]:hover,
+[onclick="deleteComment(this)"]:hover,
+span.repostbutton:hover,
+span.bookmarkbutton:hover,
+span.complaintbutton:hover,
+span.fast-quote:hover {
+    color: var(--text-hover)!important;
+}
+
+.liked .fas, .reposted .fas, .bookmarked .fas {
+    color: var(--text)!important;
+}
+
+a.btn.btn-primary,
+a.btn.btn-secondary,
+a.btn.btn-outline-primary.mb-2.w-100,
+a.btn.btn-outline-primary.mb-3,
+button.btn.btn-secondary,
+button.btn.btn-primary {
+    border: 1px solid var(--border)!important;
+    background: var(--post);
+    color: var(--text);
+    border-radius: 0!important;
+}
+
+a.btn.btn-primary:hover,
+a.btn.btn-secondary:hover,
+a.btn.btn-outline-primary.mb-2.w-100:hover,
+a.btn.btn-outline-primary.mb-3:hover,
+button.btn.btn-secondary:hover,
+button.btn.btn-primary:hover {
+    border: 1px solid var(--border)!important;
+    background: var(--header)!important;
+    color: var(--text-hover)!important;
+    border-radius: 0!important;
+}
+
+input[type=submit]:nth-child(1):hover,
+input[type=submit]:nth-child(2):hover,
+input[type=submit]:nth-child(3):hover,
+#submitpreview:hover,
+input[type=submit]:nth-child(7):hover,
+input[type=submit]:nth-child(20):hover,
+input[type=button]:nth-child(21):hover,
+input[type=submit]:nth-child(22):hover,
+input[type=submit]:nth-child(23):hover,
+input[type=submit]:nth-child(24):hover,
+ input[type=submit]:nth-child(25):hover,
+input[type=submit]:nth-child(26):hover,
+input[type=submit]:nth-child(27):hover {
+    border: 1px solid var(--border)!important;
+    background: var(--header)!important;
+    color: var(--text-hover)!important;
+}
+
+/*кнопки вверх-вниз*/
+
+[onclick="window.scroll({top: 0,behavior: 'smooth'})"] {
+    font-size: 0px;
+    text-shadow: unset !important;
+}
+
+[onclick="window.scroll({top: 0,behavior: 'smooth'})"]:before { /*вверх*/
+    content: '\25B2';
+    font-size: 16px;
+    width: 30px;
+    height: 30px;
+    position: fixed;
+    border: 1px solid var(--border)!important;
+    background: var(--post);
+    color: var(--text);
+    padding-left: 6px;
+    padding-bottom: 2px;
+    border-radius:0;
+    left: 55px;
+    bottom: 52.5%;
+    z-index: 8;
+    transition: 0.3s;
+}
+
+[onclick="window.scroll({top: 0,behavior: 'smooth'})"]:hover:before { 
+    border: 1px solid var(--border)!important;
+    background: var(--header)!important;
+    color: var(--text-hover)!important;
+    transition: 0.3s;
+}
+
+[href="#footer"] { 
+    font-size: 0px;
+}
+
+[href="#footer"]:before { /*вниз*/
+    content: '\25BC';
+    font-size: 16px;
+    width: 30px;
+    height: 30px;
+    position: fixed;
+    left: 55px;
+    bottom: 48.5%;
+    border: 1px solid var(--border)!important;
+    background: var(--post);
+    color: var(--text);
+    padding-left: 6px;
+    padding-top: 2px;
+    border-radius:0;
+    z-index: 7;
+    transition: 0.3s;
+}
+
+[href="#footer"]:hover:before { 
+    border: 1px solid var(--border)!important;
+    background: var(--header)!important;
+    color: var(--text-hover)!important;
+    transition: 0.3s;
+}
+
+/*авы*/
+
+.avatars-fullscreen-link-wrapper {
+    background: var(--post);
+    border-right: 1px solid var(--border);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+ #avatars-fullscreen-modal .modal-content {
+    max-height: 90vh;
+    width: 60%;
+    margin: auto;
+}
+
+.avatar-select-list {
+    background: transparent;
+    text-align: center;
+    overflow-y: scroll;
+}
+
+.avatar-select-label {
+    width: 90px;
+    margin: 2px;
+    filter: grayscale(0);
+    border: 1px solid var(--border);
+    transition: 0.3s;
+}
+
+ 
+.avatar-select-label-selected {
+    width: 100px;
+    border: 1px solid var(--border);
+    filter: grayscale(0);
+    transition: 0.3s;
+}
+
+/* скролл */
+
+::-webkit-scrollbar { 
+    width: 17px;
+    height: 17px;
+    background-color: var(--text);
+}
+
+::-webkit-scrollbar-thumb {
+    border: 6px solid var(--header);
+    background-color: var(--text);
+    min-height: 24px;
+    min-width: 24px; 
+}
+
+::-webkit-scrollbar-track {
+    border: 8px solid var(--header);
+    background-color: var(--text);
+}
+
+@media (max-width: 1366px) {
+
+.py-4 {
+    width: 80%;
+}
+
+.left-menu {
+    width: 35%;
+}
+}
+
+
+@media (max-width: 700px) {
+
+body:before {
+    display: none;
+}
+
+.py-4 {
+    width: 100%!important;
+}
+
+.left-menu {
+    width: 95%;
+    margin-left: 10px !important;
+    margin-bottom: 10px !important;
+    overflow-x: unset!important;
+}
+
+.post-header {
+    font-size: 12px;
+}
+
+.post-content {
+    margin: 40px 5px !important;
+}
+
+.post-title-user {
+    font-size: 14px;
+}
+
+.avatar-select-label {
+    width: 73px!important;
+    margin-top: 2px;
+    border: 1px solid var(--border);
+    transition: 0.3s;
+}
+
+.avatar-select-label-selected {
+    width: 78px!important;
+    border: 1px solid var(--border);
+    transition: 0.3s;
+}
+
+#avatars-fullscreen-modal .modal-body img {
+    max-width: unset;
+}
+
+.avatars-fullscreen-link-wrapper {
+    width: 98% !important;
+    margin: auto;
+    border: 1px solid var(--border);
+}
+
+#avatars-fullscreen-modal .modal-content {
+    max-height: 80vh!important;
+    width: 100%;
+    margin: auto;
+}
+
+.post-avatar img {
+    width: 75px !important;
+}
+
+/*кнопки вверх-вниз*/
+
+[href="#footer"]:before { /*вниз*/
+    content: '\25BC';
+    font-size: 30px;
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    color: var(--text);
+    top: 8px;
+    left: 65%;
+    border: 1px solid #bebebe00!important;
+    background: #ffffff00!important;
+    border-radius:0px;
+    z-index: 1;
+    transition: 0.3s;
+}
+
+[onclick="window.scroll({top: 0,behavior: 'smooth'})"]:before { /*вверх*/
+    content: '\25B2';
+    font-size: 30px;
+    width: 30px;
+    height: 30px;
+    position: sticky;
+    color: var(--text);
+    right: 20px;
+    bottom: 15px;
+    border: 1px solid #bebebe00!important;
+    background: #ffffff00!important;
+    border-radius:0px;
+    right: 20px;
+    bottom: 67px;
+    z-index: 8;
+    transition: 0.3s;
+}
+
+.menu__btn > span, .menu__btn > span::before, .menu__btn > span::after {
+    background: var(--text);
+}
+
+.menu__box {
+    border: 1px solid var(--border) !important;
+    background: var(--post);
+}
+
+.fa-heart:before,
+.fa-retweet:before,
+.fa-bookmark:before,
+.fa-trash-alt:before,
+.fa-exclamation-triangle:before,
+.fa-quote-left:before,
+.fa-lock-open:before,
+.fa-step-backward:before,
+.fa-step-forward:before,
+.fa-tags:before,
+.fa-align-justify:before,
+.fa-align-center:before,
+.fa-align-right:before,
+.fa-image:before,
+.fa-cloud-upload-alt:before,
+.fa-clipboard:before,
+.fa-music:before,
+.fa-video:before,
+.fa-user:before,
+.fa-book:before,
+.fa-link:before,
+.fa-paragraph:before,
+.fa-remove-format:before,
+.tag_bar > span,
+.fa-external-link-alt:before,
+.fa-pen:before {
+    font-size: 13px;
+}
+
+.fa-smile-wink:before {
+    font-size: 16px;
+}
+
+.fa-angle-down:before {
+    font-size: 15px;
+}
+
+span.comments_count a {
+    font-size: 14px;
+}
+
+.fas, .far, .tag_bar > * {
+    padding: 0!important;
+}
+
+.left-menu > div.mobile_open_menu > h3 {
+    color: var(--text);
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 14px;
+    padding: 0 0 2px 0 !important;
+}
+
+.bg-white{
+    width: 100%;
+    padding: 5px;
+    margin-top: 0px !important;
+}
+
+.navbar-expand-md>.container, .navbar-expand-md>.container-fluid {
+    width: 100%!important;
+    padding: 15px;
+}
+
+a.navbar-brand {
+    font-size: 0;
+    content: ''!important;
+    position: absolute;
+    background: url(https://i1.beon.fun/53/92/9253/5/2070505/logofa.png) no-repeat;
+    background-size: 130px 60px;
+    width: 130px;
+    height: 60px;
+    top: 8px;
+    left: 10px;
+}
+
+.left-menu:before {
+    display: none;
+}
+
+.datebg {
+    display: block;
+    max-width: fit-content;
+    margin-left: auto;
+    margin-right: 10px!important;
+    margin-bottom: 35px!important;
+    margin-top: 0!important;
+    padding-left: 0!important;
+    padding-right: 1px!important;
+    font-weight: 400;
+    font-size: 13px;
+    text-align: right!important;
+}
+
+.textareabg {
+    margin-left: 5px!important;
+    margin-right: 5px;
+}
+
+.comment-content {
+    margin-left: 5px!important;
+    margin-right: 5px!important;
+}
+}
