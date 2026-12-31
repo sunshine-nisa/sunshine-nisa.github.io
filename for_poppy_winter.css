@@ -251,6 +251,7 @@ h3.left-menu-text {
     padding-right: 10px;
     padding-bottom: 3px;
     min-height: unset;
+    position: relative;
 }
 
 .comment-box h2 {
